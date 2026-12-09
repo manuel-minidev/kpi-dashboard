@@ -1,0 +1,601 @@
+order_id,date,region,category,revenue
+1104,2026-11-09,North,Sports,49.94
+1138,2026-11-09,South,Clothing,125.41
+1170,2026-11-09,South,Home & Garden,123.02
+1233,2026-11-09,South,Electronics,33.08
+1272,2026-11-09,North,Home & Garden,222.65
+1300,2026-11-09,East,Sports,221.74
+1303,2026-11-09,North,Clothing,249.42
+1369,2026-11-09,West,Sports,152.1
+1381,2026-11-09,East,Clothing,110.81
+1385,2026-11-09,East,Home & Garden,278.4
+1410,2026-11-09,East,Electronics,283.93
+1415,2026-11-09,East,Electronics,16.37
+1429,2026-11-09,East,Clothing,84.75
+1454,2026-11-09,West,Groceries,94.62
+1465,2026-11-09,West,Groceries,141.21
+1478,2026-11-09,North,Groceries,262.07
+1540,2026-11-09,East,Clothing,293.27
+1575,2026-11-09,North,Home & Garden,158.27
+1036,2026-11-10,East,Clothing,66.01
+1056,2026-11-10,East,Electronics,266.96
+1117,2026-11-10,East,Home & Garden,205.04
+1147,2026-11-10,East,Sports,63.35
+1150,2026-11-10,North,Groceries,77.77
+1250,2026-11-10,East,Electronics,268.44
+1279,2026-11-10,East,Clothing,69.66
+1328,2026-11-10,South,Electronics,145.45
+1352,2026-11-10,South,Sports,36.68
+1397,2026-11-10,East,Home & Garden,32.92
+1518,2026-11-10,East,Clothing,165.33
+1542,2026-11-10,South,Home & Garden,19.49
+1546,2026-11-10,South,Sports,172.73
+1562,2026-11-10,South,Groceries,164.44
+1574,2026-11-10,North,Clothing,151.81
+1584,2026-11-10,South,Sports,72.25
+1001,2026-11-11,East,Sports,143.18
+1007,2026-11-11,South,Groceries,151.17
+1010,2026-11-11,West,Sports,91.96
+1033,2026-11-11,South,Sports,124.43
+1045,2026-11-11,West,Sports,137.71
+1069,2026-11-11,West,Sports,168.55
+1087,2026-11-11,South,Sports,105.71
+1127,2026-11-11,East,Home & Garden,284.52
+1133,2026-11-11,West,Groceries,155.14
+1172,2026-11-11,West,Clothing,185.02
+1196,2026-11-11,South,Groceries,125.94
+1217,2026-11-11,North,Home & Garden,45.71
+1218,2026-11-11,North,Groceries,238.27
+1243,2026-11-11,West,Sports,250.48
+1246,2026-11-11,North,Electronics,99.86
+1280,2026-11-11,East,Groceries,66.47
+1359,2026-11-11,West,Sports,160.19
+1376,2026-11-11,North,Clothing,99.72
+1387,2026-11-11,East,Sports,120.49
+1431,2026-11-11,South,Groceries,233.6
+1439,2026-11-11,South,Electronics,264.05
+1581,2026-11-11,East,Electronics,129.42
+1588,2026-11-11,East,Electronics,143.36
+1018,2026-11-12,South,Home & Garden,45.65
+1074,2026-11-12,North,Home & Garden,275.47
+1120,2026-11-12,East,Clothing,137.64
+1157,2026-11-12,East,Clothing,273.55
+1171,2026-11-12,East,Sports,263.16
+1198,2026-11-12,South,Home & Garden,245.74
+1221,2026-11-12,North,Sports,200.72
+1258,2026-11-12,North,Groceries,5.15
+1310,2026-11-12,North,Home & Garden,128.5
+1313,2026-11-12,South,Home & Garden,170.56
+1322,2026-11-12,East,Home & Garden,67.62
+1365,2026-11-12,West,Groceries,175.17
+1386,2026-11-12,East,Clothing,280.17
+1414,2026-11-12,South,Home & Garden,6.36
+1418,2026-11-12,South,Groceries,12.83
+1434,2026-11-12,South,Sports,289.8
+1436,2026-11-12,East,Groceries,257.41
+1443,2026-11-12,South,Groceries,147.12
+1460,2026-11-12,South,Clothing,53.2
+1480,2026-11-12,West,Groceries,131.56
+1497,2026-11-12,West,Groceries,162.79
+1501,2026-11-12,South,Clothing,136.28
+1516,2026-11-12,South,Sports,239.76
+1538,2026-11-12,South,Electronics,157.15
+1580,2026-11-12,North,Home & Garden,145.99
+1583,2026-11-12,East,Electronics,179.92
+1041,2026-11-13,East,Groceries,83.04
+1058,2026-11-13,East,Groceries,157.71
+1083,2026-11-13,West,Clothing,223.78
+1100,2026-11-13,North,Electronics,87.86
+1118,2026-11-13,South,Groceries,254.57
+1178,2026-11-13,North,Home & Garden,149.5
+1182,2026-11-13,East,Clothing,274.24
+1187,2026-11-13,North,Groceries,230.58
+1241,2026-11-13,South,Home & Garden,109.23
+1256,2026-11-13,West,Electronics,24.92
+1273,2026-11-13,North,Groceries,80.95
+1287,2026-11-13,North,Electronics,122.56
+1306,2026-11-13,East,Clothing,19.59
+1329,2026-11-13,South,Electronics,280.98
+1350,2026-11-13,South,Electronics,279.25
+1357,2026-11-13,South,Sports,227.51
+1390,2026-11-13,West,Electronics,172.54
+1408,2026-11-13,East,Groceries,202.34
+1457,2026-11-13,South,Sports,158.53
+1462,2026-11-13,East,Home & Garden,116.14
+1467,2026-11-13,West,Home & Garden,68.23
+1522,2026-11-13,North,Home & Garden,147.47
+1528,2026-11-13,East,Groceries,27.84
+1532,2026-11-13,East,Sports,185.61
+1533,2026-11-13,West,Home & Garden,15.38
+1536,2026-11-13,North,Home & Garden,292.84
+1023,2026-11-14,North,Sports,186.94
+1052,2026-11-14,East,Groceries,78.28
+1072,2026-11-14,East,Electronics,13.87
+1102,2026-11-14,East,Groceries,140.19
+1168,2026-11-14,South,Groceries,207.2
+1230,2026-11-14,North,Home & Garden,297.65
+1251,2026-11-14,West,Clothing,47.45
+1253,2026-11-14,West,Electronics,33.35
+1259,2026-11-14,East,Clothing,133.71
+1262,2026-11-14,West,Clothing,197.42
+1349,2026-11-14,West,Groceries,267.07
+1392,2026-11-14,East,Clothing,199.33
+1398,2026-11-14,South,Home & Garden,53.99
+1411,2026-11-14,South,Home & Garden,120.78
+1426,2026-11-14,North,Sports,264.24
+1469,2026-11-14,South,Groceries,60.6
+1523,2026-11-14,South,Home & Garden,139.64
+1543,2026-11-14,West,Groceries,50.31
+1544,2026-11-14,West,Electronics,23.68
+1564,2026-11-14,East,Home & Garden,99.62
+1009,2026-11-15,West,Clothing,79.47
+1032,2026-11-15,South,Home & Garden,114.52
+1078,2026-11-15,North,Home & Garden,123.13
+1142,2026-11-15,West,Electronics,201.91
+1224,2026-11-15,East,Home & Garden,57.03
+1326,2026-11-15,West,Electronics,267.63
+1339,2026-11-15,South,Home & Garden,56.96
+1363,2026-11-15,West,Clothing,100.56
+1412,2026-11-15,West,Electronics,277.55
+1486,2026-11-15,West,Groceries,16.92
+1567,2026-11-15,North,Groceries,133.25
+1097,2026-11-16,East,Clothing,193.51
+1119,2026-11-16,North,Groceries,16.87
+1148,2026-11-16,South,Home & Garden,234.55
+1189,2026-11-16,East,Sports,146.78
+1206,2026-11-16,West,Electronics,233.43
+1209,2026-11-16,South,Electronics,299.59
+1211,2026-11-16,North,Electronics,50.42
+1315,2026-11-16,East,Clothing,84.86
+1327,2026-11-16,East,Clothing,143.64
+1346,2026-11-16,North,Groceries,83.12
+1380,2026-11-16,East,Home & Garden,178.85
+1384,2026-11-16,East,Groceries,191.78
+1483,2026-11-16,West,Electronics,162.71
+1508,2026-11-16,West,Sports,32.81
+1510,2026-11-16,North,Clothing,213.81
+1566,2026-11-16,North,Sports,203.49
+1568,2026-11-16,South,Groceries,72.45
+1593,2026-11-16,North,Clothing,196.21
+1039,2026-11-17,West,Clothing,269.36
+1096,2026-11-17,South,Groceries,134.21
+1111,2026-11-17,East,Groceries,199.69
+1143,2026-11-17,East,Electronics,198.38
+1152,2026-11-17,North,Clothing,43.16
+1154,2026-11-17,West,Sports,45.9
+1216,2026-11-17,West,Home & Garden,25.54
+1263,2026-11-17,North,Electronics,247.82
+1271,2026-11-17,South,Sports,121.37
+1281,2026-11-17,North,Electronics,226.69
+1292,2026-11-17,East,Groceries,120.91
+1299,2026-11-17,North,Groceries,90.28
+1314,2026-11-17,West,Clothing,118.68
+1342,2026-11-17,South,Clothing,99.52
+1353,2026-11-17,East,Groceries,39.02
+1399,2026-11-17,West,Sports,218.32
+1413,2026-11-17,North,Home & Garden,175.8
+1419,2026-11-17,North,Electronics,224.32
+1450,2026-11-17,North,Sports,39.93
+1481,2026-11-17,West,Sports,132.17
+1495,2026-11-17,South,Electronics,251.24
+1505,2026-11-17,South,Sports,60.86
+1509,2026-11-17,West,Clothing,260.85
+1534,2026-11-17,West,Sports,51.47
+1573,2026-11-17,South,Clothing,36.66
+1066,2026-11-18,East,Electronics,147.2
+1077,2026-11-18,East,Home & Garden,142.18
+1088,2026-11-18,East,Clothing,19.78
+1136,2026-11-18,East,Sports,195.89
+1167,2026-11-18,East,Clothing,122.9
+1190,2026-11-18,North,Sports,139.65
+1226,2026-11-18,North,Sports,167.89
+1239,2026-11-18,North,Clothing,20.17
+1254,2026-11-18,North,Clothing,50.29
+1294,2026-11-18,West,Clothing,292.8
+1307,2026-11-18,South,Sports,182.46
+1309,2026-11-18,South,Sports,81.75
+1321,2026-11-18,West,Sports,5.31
+1333,2026-11-18,South,Sports,62.67
+1338,2026-11-18,North,Electronics,129.71
+1368,2026-11-18,South,Home & Garden,293.7
+1400,2026-11-18,East,Home & Garden,119.78
+1403,2026-11-18,East,Sports,227.88
+1442,2026-11-18,West,Electronics,244.23
+1447,2026-11-18,North,Clothing,130.37
+1525,2026-11-18,West,Groceries,111.67
+1526,2026-11-18,West,Home & Garden,120.49
+1554,2026-11-18,West,Clothing,284.91
+1595,2026-11-18,East,Groceries,131.31
+1044,2026-11-19,South,Groceries,127.0
+1053,2026-11-19,North,Electronics,77.21
+1063,2026-11-19,North,Groceries,43.87
+1139,2026-11-19,East,Home & Garden,134.81
+1169,2026-11-19,North,Sports,11.85
+1194,2026-11-19,West,Home & Garden,81.05
+1197,2026-11-19,West,Home & Garden,69.56
+1199,2026-11-19,South,Electronics,258.87
+1201,2026-11-19,North,Sports,7.21
+1268,2026-11-19,West,Clothing,163.99
+1301,2026-11-19,North,Groceries,172.09
+1371,2026-11-19,South,Electronics,291.41
+1487,2026-11-19,West,Groceries,213.21
+1521,2026-11-19,North,Electronics,212.93
+1022,2026-11-20,South,Groceries,254.51
+1068,2026-11-20,West,Clothing,53.26
+1094,2026-11-20,West,Electronics,67.53
+1188,2026-11-20,East,Clothing,229.96
+1332,2026-11-20,East,Electronics,177.8
+1374,2026-11-20,South,Sports,177.5
+1379,2026-11-20,South,Electronics,260.51
+1393,2026-11-20,North,Clothing,168.55
+1440,2026-11-20,West,Clothing,115.47
+1498,2026-11-20,West,Electronics,275.14
+1552,2026-11-20,East,Sports,187.25
+1576,2026-11-20,South,Electronics,154.92
+1005,2026-11-21,West,Home & Garden,288.0
+1027,2026-11-21,South,Electronics,52.29
+1065,2026-11-21,East,Clothing,285.91
+1144,2026-11-21,South,Groceries,200.56
+1163,2026-11-21,West,Clothing,80.26
+1164,2026-11-21,West,Clothing,189.52
+1165,2026-11-21,South,Groceries,99.54
+1238,2026-11-21,North,Home & Garden,130.31
+1248,2026-11-21,North,Sports,241.41
+1275,2026-11-21,East,Sports,153.73
+1373,2026-11-21,South,Home & Garden,122.27
+1425,2026-11-21,West,Groceries,102.56
+1464,2026-11-21,East,Groceries,16.83
+1473,2026-11-21,West,Clothing,124.47
+1496,2026-11-21,North,Home & Garden,50.95
+1500,2026-11-21,South,Sports,122.18
+1547,2026-11-21,East,Sports,274.17
+1572,2026-11-21,East,Clothing,60.43
+1585,2026-11-21,South,Home & Garden,193.09
+1004,2026-11-22,North,Home & Garden,147.04
+1020,2026-11-22,North,Groceries,168.1
+1030,2026-11-22,South,Clothing,221.86
+1031,2026-11-22,East,Sports,92.33
+1047,2026-11-22,South,Sports,214.52
+1073,2026-11-22,East,Sports,40.09
+1082,2026-11-22,North,Home & Garden,246.4
+1091,2026-11-22,West,Clothing,188.7
+1114,2026-11-22,West,Sports,285.27
+1121,2026-11-22,North,Electronics,268.28
+1140,2026-11-22,West,Groceries,42.11
+1155,2026-11-22,East,Clothing,88.64
+1176,2026-11-22,West,Sports,100.05
+1186,2026-11-22,East,Clothing,224.77
+1205,2026-11-22,East,Electronics,45.81
+1214,2026-11-22,South,Home & Garden,280.21
+1219,2026-11-22,East,Sports,84.84
+1222,2026-11-22,East,Sports,37.99
+1231,2026-11-22,North,Groceries,299.83
+1267,2026-11-22,West,Home & Garden,247.82
+1285,2026-11-22,West,Groceries,56.73
+1298,2026-11-22,North,Home & Garden,198.54
+1335,2026-11-22,South,Sports,68.16
+1354,2026-11-22,South,Home & Garden,187.77
+1407,2026-11-22,West,Electronics,181.23
+1435,2026-11-22,North,Groceries,289.26
+1485,2026-11-22,North,Clothing,287.82
+1506,2026-11-22,North,Sports,89.38
+1537,2026-11-22,East,Groceries,69.52
+1054,2026-11-23,West,Home & Garden,52.57
+1055,2026-11-23,East,Home & Garden,282.31
+1070,2026-11-23,North,Electronics,66.28
+1076,2026-11-23,East,Home & Garden,184.4
+1109,2026-11-23,South,Groceries,219.22
+1124,2026-11-23,North,Sports,161.77
+1183,2026-11-23,North,Clothing,277.54
+1185,2026-11-23,South,Clothing,293.57
+1203,2026-11-23,East,Clothing,240.27
+1235,2026-11-23,West,Clothing,293.12
+1252,2026-11-23,West,Electronics,264.33
+1276,2026-11-23,East,Clothing,226.33
+1277,2026-11-23,East,Groceries,142.08
+1282,2026-11-23,West,Electronics,40.08
+1284,2026-11-23,North,Electronics,57.01
+1290,2026-11-23,South,Groceries,197.79
+1367,2026-11-23,East,Sports,55.25
+1405,2026-11-23,North,Electronics,248.9
+1444,2026-11-23,South,Groceries,171.5
+1453,2026-11-23,East,Electronics,88.9
+1474,2026-11-23,East,Home & Garden,243.65
+1519,2026-11-23,East,Groceries,270.18
+1563,2026-11-23,West,Electronics,58.93
+1011,2026-11-24,West,Home & Garden,230.62
+1017,2026-11-24,North,Groceries,26.19
+1021,2026-11-24,South,Home & Garden,33.61
+1115,2026-11-24,West,Sports,106.1
+1159,2026-11-24,North,Electronics,164.91
+1180,2026-11-24,West,Groceries,103.56
+1296,2026-11-24,East,Groceries,61.73
+1344,2026-11-24,South,Groceries,21.3
+1351,2026-11-24,North,Clothing,34.45
+1366,2026-11-24,East,Groceries,242.83
+1406,2026-11-24,West,Sports,278.61
+1420,2026-11-24,North,Sports,256.38
+1445,2026-11-24,East,Electronics,294.73
+1449,2026-11-24,East,Sports,128.2
+1488,2026-11-24,West,Groceries,94.02
+1507,2026-11-24,North,Sports,289.49
+1549,2026-11-24,East,Sports,189.67
+1556,2026-11-24,East,Clothing,31.72
+1578,2026-11-24,North,Electronics,298.47
+1029,2026-11-25,East,Electronics,177.35
+1034,2026-11-25,South,Home & Garden,229.2
+1057,2026-11-25,West,Clothing,234.32
+1079,2026-11-25,East,Electronics,161.91
+1113,2026-11-25,East,Home & Garden,144.47
+1126,2026-11-25,North,Electronics,94.23
+1131,2026-11-25,East,Groceries,170.74
+1132,2026-11-25,South,Home & Garden,217.34
+1134,2026-11-25,West,Sports,272.59
+1158,2026-11-25,South,Electronics,64.74
+1229,2026-11-25,West,Clothing,197.54
+1289,2026-11-25,North,Electronics,45.48
+1295,2026-11-25,East,Groceries,262.49
+1305,2026-11-25,South,Groceries,12.84
+1308,2026-11-25,North,Groceries,148.43
+1330,2026-11-25,East,Sports,22.55
+1331,2026-11-25,East,Electronics,68.48
+1456,2026-11-25,West,Clothing,12.07
+1539,2026-11-25,East,Electronics,281.17
+1561,2026-11-25,East,Clothing,232.38
+1116,2026-11-26,West,Clothing,57.28
+1129,2026-11-26,South,Home & Garden,222.86
+1228,2026-11-26,West,Sports,207.42
+1242,2026-11-26,East,Groceries,237.3
+1260,2026-11-26,West,Groceries,233.51
+1266,2026-11-26,East,Electronics,258.94
+1270,2026-11-26,North,Electronics,32.36
+1288,2026-11-26,North,Electronics,297.16
+1394,2026-11-26,South,Electronics,99.61
+1424,2026-11-26,West,Electronics,237.06
+1437,2026-11-26,West,Electronics,60.34
+1455,2026-11-26,North,Electronics,262.93
+1468,2026-11-26,East,Home & Garden,46.19
+1520,2026-11-26,South,Groceries,291.68
+1531,2026-11-26,South,Home & Garden,279.55
+1535,2026-11-26,East,Sports,65.72
+1548,2026-11-26,West,Clothing,163.48
+1570,2026-11-26,West,Electronics,54.82
+1597,2026-11-26,East,Sports,257.59
+1040,2026-11-27,West,Electronics,34.62
+1085,2026-11-27,North,Clothing,50.1
+1137,2026-11-27,East,Home & Garden,106.0
+1192,2026-11-27,South,Groceries,195.22
+1193,2026-11-27,East,Sports,90.35
+1240,2026-11-27,West,Sports,203.32
+1245,2026-11-27,North,Electronics,127.92
+1269,2026-11-27,South,Home & Garden,246.66
+1323,2026-11-27,South,Electronics,268.88
+1343,2026-11-27,West,Electronics,111.42
+1490,2026-11-27,North,Electronics,18.31
+1494,2026-11-27,South,Clothing,22.65
+1599,2026-11-27,West,Groceries,107.56
+1003,2026-11-28,East,Sports,18.33
+1026,2026-11-28,North,Sports,79.71
+1099,2026-11-28,North,Groceries,298.04
+1108,2026-11-28,East,Clothing,99.15
+1123,2026-11-28,West,Groceries,297.58
+1130,2026-11-28,East,Clothing,123.93
+1156,2026-11-28,South,Groceries,204.05
+1162,2026-11-28,East,Electronics,184.97
+1237,2026-11-28,West,Groceries,141.06
+1244,2026-11-28,North,Groceries,247.26
+1255,2026-11-28,South,Groceries,162.48
+1311,2026-11-28,West,Clothing,228.58
+1316,2026-11-28,South,Sports,158.97
+1341,2026-11-28,East,Groceries,258.78
+1372,2026-11-28,South,Clothing,117.32
+1446,2026-11-28,North,Clothing,184.13
+1458,2026-11-28,West,Sports,141.78
+1475,2026-11-28,South,Home & Garden,292.45
+1479,2026-11-28,South,Sports,192.1
+1502,2026-11-28,South,Electronics,23.62
+1569,2026-11-28,West,Electronics,217.96
+1600,2026-11-28,East,Groceries,200.45
+1008,2026-11-29,East,Home & Garden,37.65
+1049,2026-11-29,West,Clothing,263.0
+1060,2026-11-29,South,Sports,161.27
+1075,2026-11-29,East,Home & Garden,99.85
+1080,2026-11-29,West,Sports,60.24
+1098,2026-11-29,East,Home & Garden,5.68
+1122,2026-11-29,West,Clothing,226.14
+1175,2026-11-29,West,Sports,256.93
+1184,2026-11-29,North,Sports,253.78
+1191,2026-11-29,North,Clothing,75.87
+1204,2026-11-29,West,Clothing,252.56
+1257,2026-11-29,North,Sports,20.58
+1283,2026-11-29,South,Clothing,30.36
+1312,2026-11-29,North,Clothing,248.85
+1416,2026-11-29,West,Electronics,205.72
+1422,2026-11-29,North,Electronics,142.4
+1550,2026-11-29,West,Home & Garden,64.55
+1587,2026-11-29,North,Electronics,294.51
+1015,2026-11-30,East,Electronics,294.8
+1043,2026-11-30,West,Sports,57.95
+1086,2026-11-30,West,Electronics,276.6
+1110,2026-11-30,South,Sports,141.02
+1174,2026-11-30,East,Groceries,281.1
+1177,2026-11-30,South,Sports,165.64
+1212,2026-11-30,West,Groceries,129.73
+1223,2026-11-30,North,Groceries,250.6
+1225,2026-11-30,East,Clothing,129.93
+1236,2026-11-30,West,Electronics,98.91
+1317,2026-11-30,East,Groceries,97.85
+1318,2026-11-30,West,Electronics,171.41
+1395,2026-11-30,East,Home & Garden,106.99
+1430,2026-11-30,South,Electronics,52.37
+1461,2026-11-30,West,Home & Garden,202.16
+1541,2026-11-30,West,Groceries,74.73
+1013,2026-12-01,West,Groceries,270.98
+1014,2026-12-01,South,Sports,295.45
+1042,2026-12-01,West,Home & Garden,254.71
+1051,2026-12-01,South,Clothing,161.6
+1059,2026-12-01,North,Groceries,149.73
+1062,2026-12-01,East,Sports,133.2
+1128,2026-12-01,North,Electronics,113.07
+1207,2026-12-01,East,Clothing,39.13
+1215,2026-12-01,West,Groceries,294.34
+1234,2026-12-01,North,Groceries,219.71
+1247,2026-12-01,North,Sports,225.9
+1360,2026-12-01,South,Sports,299.02
+1377,2026-12-01,North,Groceries,62.0
+1378,2026-12-01,East,Home & Garden,35.47
+1391,2026-12-01,South,Home & Garden,141.24
+1423,2026-12-01,West,Sports,6.61
+1432,2026-12-01,North,Sports,151.49
+1463,2026-12-01,North,Electronics,187.52
+1471,2026-12-01,East,Home & Garden,33.56
+1489,2026-12-01,East,Sports,271.38
+1493,2026-12-01,West,Home & Garden,39.66
+1512,2026-12-01,North,Groceries,292.89
+1557,2026-12-01,North,Clothing,71.65
+1002,2026-12-02,West,Groceries,81.53
+1016,2026-12-02,East,Electronics,286.13
+1025,2026-12-02,East,Groceries,53.77
+1050,2026-12-02,West,Sports,105.1
+1071,2026-12-02,West,Clothing,79.69
+1089,2026-12-02,South,Electronics,106.01
+1105,2026-12-02,North,Home & Garden,191.52
+1106,2026-12-02,East,Home & Garden,120.91
+1107,2026-12-02,North,Clothing,276.95
+1112,2026-12-02,East,Clothing,181.91
+1135,2026-12-02,North,Groceries,128.69
+1160,2026-12-02,East,Clothing,211.91
+1173,2026-12-02,North,Groceries,135.96
+1210,2026-12-02,West,Clothing,61.81
+1213,2026-12-02,East,Clothing,187.8
+1249,2026-12-02,West,Home & Garden,149.92
+1261,2026-12-02,West,Home & Garden,15.28
+1278,2026-12-02,East,Clothing,113.53
+1320,2026-12-02,East,Groceries,24.49
+1370,2026-12-02,North,Sports,150.63
+1402,2026-12-02,East,Home & Garden,170.99
+1476,2026-12-02,North,Sports,28.82
+1484,2026-12-02,East,Home & Garden,298.1
+1559,2026-12-02,South,Groceries,283.98
+1598,2026-12-02,West,Electronics,191.16
+1028,2026-12-03,South,Sports,256.32
+1038,2026-12-03,South,Electronics,40.59
+1084,2026-12-03,West,Sports,143.28
+1090,2026-12-03,West,Home & Garden,239.36
+1092,2026-12-03,West,Sports,226.5
+1101,2026-12-03,East,Home & Garden,23.31
+1103,2026-12-03,North,Home & Garden,43.06
+1149,2026-12-03,South,Home & Garden,258.89
+1166,2026-12-03,West,Electronics,292.96
+1227,2026-12-03,East,Home & Garden,152.73
+1291,2026-12-03,North,Clothing,137.38
+1302,2026-12-03,North,Clothing,167.52
+1334,2026-12-03,East,Electronics,205.46
+1336,2026-12-03,West,Electronics,34.25
+1388,2026-12-03,South,Electronics,102.13
+1428,2026-12-03,South,Groceries,171.7
+1433,2026-12-03,East,Electronics,163.26
+1472,2026-12-03,North,Groceries,284.46
+1482,2026-12-03,West,Electronics,15.59
+1514,2026-12-03,South,Home & Garden,283.3
+1524,2026-12-03,North,Home & Garden,118.97
+1545,2026-12-03,South,Clothing,62.56
+1551,2026-12-03,South,Sports,241.17
+1553,2026-12-03,South,Home & Garden,259.92
+1591,2026-12-03,South,Groceries,22.8
+1596,2026-12-03,East,Clothing,193.19
+1006,2026-12-04,East,Sports,197.49
+1019,2026-12-04,North,Sports,94.82
+1037,2026-12-04,North,Electronics,282.75
+1093,2026-12-04,West,Groceries,239.12
+1125,2026-12-04,West,Sports,199.7
+1146,2026-12-04,South,Sports,101.33
+1151,2026-12-04,West,Electronics,202.02
+1232,2026-12-04,North,Electronics,157.36
+1297,2026-12-04,East,Groceries,70.14
+1361,2026-12-04,North,Clothing,18.03
+1427,2026-12-04,North,Groceries,115.05
+1459,2026-12-04,South,Sports,208.59
+1477,2026-12-04,East,Electronics,197.24
+1513,2026-12-04,North,Sports,253.44
+1560,2026-12-04,South,Groceries,116.6
+1582,2026-12-04,West,Clothing,24.71
+1589,2026-12-04,East,Groceries,269.54
+1590,2026-12-04,North,Home & Garden,145.29
+1035,2026-12-05,North,Home & Garden,232.84
+1048,2026-12-05,East,Groceries,256.14
+1095,2026-12-05,North,Sports,277.52
+1304,2026-12-05,West,Clothing,214.61
+1358,2026-12-05,East,Home & Garden,246.84
+1362,2026-12-05,South,Clothing,123.37
+1364,2026-12-05,North,Sports,284.85
+1375,2026-12-05,North,Electronics,42.78
+1389,2026-12-05,North,Sports,138.06
+1396,2026-12-05,East,Electronics,116.68
+1492,2026-12-05,South,Sports,252.06
+1504,2026-12-05,North,Electronics,96.64
+1517,2026-12-05,West,Home & Garden,165.97
+1558,2026-12-05,West,Home & Garden,134.16
+1565,2026-12-05,East,Groceries,197.69
+1579,2026-12-05,South,Clothing,148.45
+1024,2026-12-06,South,Home & Garden,165.0
+1061,2026-12-06,North,Clothing,163.29
+1067,2026-12-06,East,Electronics,286.2
+1153,2026-12-06,North,Groceries,86.17
+1179,2026-12-06,South,Groceries,191.5
+1202,2026-12-06,South,Clothing,104.16
+1220,2026-12-06,West,Groceries,266.03
+1264,2026-12-06,West,Electronics,54.56
+1324,2026-12-06,North,Electronics,195.66
+1345,2026-12-06,North,Clothing,110.42
+1421,2026-12-06,North,Clothing,151.44
+1438,2026-12-06,North,Home & Garden,180.31
+1452,2026-12-06,South,Electronics,252.13
+1470,2026-12-06,North,Home & Garden,106.52
+1491,2026-12-06,East,Home & Garden,281.08
+1499,2026-12-06,North,Clothing,172.4
+1527,2026-12-06,West,Sports,31.48
+1529,2026-12-06,East,Groceries,235.06
+1530,2026-12-06,East,Electronics,136.59
+1577,2026-12-06,South,Clothing,133.82
+1586,2026-12-06,South,Clothing,20.0
+1592,2026-12-06,South,Sports,247.55
+1081,2026-12-07,East,Home & Garden,296.64
+1181,2026-12-07,West,Sports,77.04
+1195,2026-12-07,South,Clothing,177.86
+1200,2026-12-07,South,Clothing,54.47
+1274,2026-12-07,North,Clothing,226.94
+1286,2026-12-07,East,Sports,247.82
+1293,2026-12-07,East,Electronics,263.15
+1319,2026-12-07,South,Groceries,204.61
+1337,2026-12-07,North,Electronics,66.06
+1340,2026-12-07,East,Home & Garden,44.73
+1348,2026-12-07,North,Sports,65.59
+1382,2026-12-07,East,Clothing,125.56
+1383,2026-12-07,East,Groceries,132.3
+1409,2026-12-07,East,Clothing,20.51
+1448,2026-12-07,East,Home & Garden,114.15
+1451,2026-12-07,East,Electronics,239.45
+1466,2026-12-07,South,Clothing,159.06
+1503,2026-12-07,West,Home & Garden,290.78
+1515,2026-12-07,North,Home & Garden,42.45
+1571,2026-12-07,East,Clothing,281.32
+1012,2026-12-08,South,Home & Garden,263.63
+1046,2026-12-08,South,Sports,77.35
+1064,2026-12-08,North,Sports,42.07
+1141,2026-12-08,West,Groceries,32.06
+1145,2026-12-08,West,Electronics,10.83
+1161,2026-12-08,North,Electronics,286.11
+1208,2026-12-08,North,Sports,120.07
+1265,2026-12-08,West,Sports,48.32
+1325,2026-12-08,North,Home & Garden,55.73
+1347,2026-12-08,West,Home & Garden,185.09
+1355,2026-12-08,West,Groceries,40.98
+1356,2026-12-08,East,Electronics,256.45
+1401,2026-12-08,West,Clothing,68.29
+1404,2026-12-08,West,Clothing,80.94
+1417,2026-12-08,South,Home & Garden,170.99
+1441,2026-12-08,East,Home & Garden,34.83
+1511,2026-12-08,East,Clothing,249.86
+1555,2026-12-08,South,Home & Garden,107.63
+1594,2026-12-08,East,Clothing,235.62
